@@ -78,10 +78,10 @@
         raise_layer {
             display-name = "SYMBOL";
             bindings = <
-&trans  &kp LS(AMPS)  &kp LS(STAR)   &kp LS(LPAR)   &kp LS(RPAR)  &kp GRAVE                      &none         &none  &none   &none   &none  &none  &kp DELETE
-&trans  &kp LS(DLLR)  &kp LS(PRCNT)  &kp LS(CARET)  &kp LBKT      &kp RBKT                &none  &none  &none  &none  &none   &none   &none  &none  &none
-&trans  &kp LS(EXCL)  &kp LS(AT)     &kp LS(POUND)  &kp LS(LBRC)  &kp LS(RBRC)  &trans           &none         &none  &none   &none   &none  &none  &trans
-                                     &trans         &trans        &none                                        &none  &trans  &trans
+&trans  &kp LS(AMPS)  &kp LS(STAR)   &kp LS(LPAR)   &kp LS(RPAR)  &kp GRAVE                      &none         &none     &none     &none   &none      &none  &kp DELETE
+&trans  &kp LS(DLLR)  &kp LS(PRCNT)  &kp LS(CARET)  &kp LBKT      &kp RBKT                &none  &none  &none  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &none  &none
+&trans  &kp LS(EXCL)  &kp LS(AT)     &kp LS(POUND)  &kp LS(LBRC)  &kp LS(RBRC)  &trans           &none         &none     &none     &none   &none      &none  &trans
+                                     &trans         &trans        &none                                        &none     &trans    &trans
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
